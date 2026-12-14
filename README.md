@@ -65,3 +65,7 @@ python3 tools/build_ch01_data.py
 - "Isla Datos" examples (used in the logic and SQL chapters) are a fictional season made up for teaching.
 - Layout inspired by Seeing Theory (Brown University).
 - This is an independent teaching project. It isn't affiliated with or endorsed by the show or its network.
+
+## Author
+
+Designed and built by Mirla Irías Carbajal · [Portfolio](https://mianiela22.github.io/mirla-s-portafolio/) · [LinkedIn](https://www.linkedin.com/in/mirla-irias-carbajal-917168295/)
